@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./todolist.js"></script>
+    <link rel="stylesheet" href="./style.css">
+   
+</head>
+<body>
+    <div class="main">
+        <div class="heading" >Your to do list</div>
+        <div class="input">
+            <input type="text" name="todoInput" id="todoInput" placeholder="Enter"> 
+            <button onclick="addTask()">Add</button>
+        
+        <div class="search">
+            <input type="text"  id="searchInput" oninput="filterTask()" placeholder="Search todo list" > 
+            <label for="searchInput" >Search</label>
+        </div>
+    </div>
+    <ul id="todoList"></ul>
+    <div >
+        <p>Total Tasks: <span id="totalTasks">0</span></p>
+        <p>Completed Tasks: <span id="completedTasks">0</span></p>
+    </div>
+    </div>
+    
+</body>
+</html>
